@@ -36,8 +36,8 @@
 	<ul class="project-card-facts">
 		{#if !QUIET_STATUSES.includes(status)}<li class="project-status" data-status={status}>{s(STATUS_NAMES[status])}</li>{/if}
 		{#each project.stats ?? [] as ref (ref.key)}
-			{@const stat = statValue(ref)}
-			{@const compact = stat.value >= 10000}
+			{const stat = $derived(statValue(ref))}
+			{const compact = $derived(stat.value >= 10000)}
 			<li><strong>{formatNumber(locale, stat.value, compact)}</strong> {tCount(locale, stat.label === 'stars' ? 'GitHub stars' : 'downloads', stat.value, compact)}</li>
 		{/each}
 		{#if project.languages}<li><strong>{s(project.languages)}</strong></li>{/if}
