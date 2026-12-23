@@ -134,7 +134,7 @@ export const PROJECTS: Project[] = [
 		repo: 'fhir-rust/fhir-rust',
 		status: 'pre-release',
 		usage: {
-			version: '4.2.4',
+			version: '5.1.0',
 			install: 'cargo add fhir serde_json',
 			code: `use fhir::r5::resources::Resource;
 
@@ -161,7 +161,7 @@ if let Resource::Patient(patient) = serde_json::from_str(json).unwrap() {
 		slug: 'hl7',
 		repo: 'hl7-rust/hl7-rust',
 		usage: {
-			version: '0.2.3',
+			version: '0.8.0',
 			install: 'cargo add hl7',
 			code: `use hl7::v2;
 
@@ -185,7 +185,7 @@ println!("{:?}", message.get("MSH-9.1")?.as_deref());`,
 		slug: 'er7',
 		repo: 'er7-rust/er7-rust',
 		usage: {
-			version: '0.3.0',
+			version: '0.5.4',
 			install: 'cargo add er7',
 			code: "let text = \"MSH|^~\\\\&|LAB|ACME|EHR|CLINIC|20260815081500||ORU^R01|MSG00042|P|2.5\\r\\\n            PID|1||444333222^^^ACME^MR||EVERYWOMAN^EVE^E||19620320|F\\r\\\n            OBX|1|NM|2093-3^Cholesterol^LN||187|mg/dL|||||F\";\n\nlet message = er7::parse(text).unwrap();\nprintln!(\"{}\", message.control_id().unwrap());\nprintln!(\"{}\", message.query(\"PID-5.1\").unwrap().unwrap());\nprintln!(\"{}\", message.query(\"OBX-3.2\").unwrap().unwrap());\n\n// What went in comes back out, byte for byte.\nprintln!(\"{}\", message.to_er7() == text);",
 			output: "MSG00042\nEVERYWOMAN\nCholesterol\ntrue"
@@ -204,7 +204,7 @@ println!("{:?}", message.get("MSH-9.1")?.as_deref());`,
 		slug: 'snomed',
 		repo: 'snomed-rust/snomed-rust',
 		usage: {
-			version: '0.56.1',
+			version: '0.65.0',
 			install: 'cargo add snomed',
 			code: `use snomed::prelude::*;
 
@@ -229,7 +229,7 @@ println!("{}", SctId::parse("22298007").is_ok());`,
 		slug: 'openehr',
 		repo: 'openehr-rust/openehr-rust',
 		usage: {
-			version: '0.11.0',
+			version: '0.16.0',
 			install: 'cargo add openehr serde_json',
 			code: "use openehr::rm::data_structures::Element;\nuse openehr::validation::Validate;\n\n// A null flavour with a value: no constructor builds this, but a sender can send it.\nlet element: Element = serde_json::from_str(\n    r#\"{\"name\":{\"value\":\"Systolic\"},\"archetype_node_id\":\"at0004\",\n        \"value\":{\"_type\":\"DV_COUNT\",\"magnitude\":1},\n        \"null_flavour\":{\"value\":\"unknown\",\"defining_code\":\n          {\"terminology_id\":{\"value\":\"openehr\"},\"code_string\":\"253\"}}}\"#,\n).unwrap();\n\nfor violation in element.validate().violations() {\n    println!(\"{}\", violation.invariant);\n}",
 			output: "Inv_null_flavour_indicated"

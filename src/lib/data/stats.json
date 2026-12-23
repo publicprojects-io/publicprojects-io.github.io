@@ -1,41 +1,41 @@
 {
-	"asOf": "2026-11-24",
+	"asOf": "2026-12-23",
 	"github": {
 		"architecture-decision-record/architecture-decision-record": {
-			"stars": 17515,
-			"forks": 2826
+			"stars": 17685,
+			"forks": 2831
 		},
 		"gitalias/gitalias": {
-			"stars": 2702,
+			"stars": 2705,
 			"forks": 347
 		},
 		"queue-theory/queue-theory": {
-			"stars": 2249,
+			"stars": 2259,
 			"forks": 77
 		},
 		"joelparkerhenderson/git-commit-message": {
-			"stars": 1304,
-			"forks": 122
+			"stars": 1301,
+			"forks": 121
 		},
 		"joelparkerhenderson/monorepo-vs-polyrepo": {
 			"stars": 1216,
-			"forks": 94
+			"forks": 93
 		},
 		"ways-of-working/ways-of-working": {
 			"stars": 753,
-			"forks": 82
+			"forks": 81
 		},
 		"joelparkerhenderson/demo-rust-axum": {
-			"stars": 443,
+			"stars": 445,
 			"forks": 43
 		},
 		"joelparkerhenderson/objectives-and-key-results": {
-			"stars": 421,
+			"stars": 422,
 			"forks": 63
 		},
 		"joelparkerhenderson/maturity-models": {
-			"stars": 286,
-			"forks": 91
+			"stars": 287,
+			"forks": 90
 		},
 		"sixarm/usv": {
 			"stars": 224,
@@ -43,7 +43,7 @@
 		},
 		"joelparkerhenderson/key-performance-indicators": {
 			"stars": 164,
-			"forks": 39
+			"forks": 38
 		},
 		"numcommand/num": {
 			"stars": 134,
@@ -59,68 +59,68 @@
 		}
 	},
 	"crates": {
-		"assertables": 2831223,
-		"nhs-number": 18518,
-		"fhir": 12173,
-		"hl7": 5306,
-		"er7": 4410,
-		"snomed": 2319,
-		"openehr": 760,
-		"schematron": 335,
-		"software-engineering": 129,
+		"assertables": 3196398,
+		"nhs-number": 19386,
+		"fhir": 15130,
+		"hl7": 6950,
+		"er7": 23091,
+		"snomed": 4420,
+		"openehr": 1095,
+		"schematron": 430,
+		"software-engineering": 130,
 		"public-value": 127,
-		"who-fic": 122,
+		"who-fic": 130,
 		"digital-health": 86,
 		"health-economics": 86
 	},
 	"gems": {
-		"sixarm_ruby_unaccent": 93577239
+		"sixarm_ruby_unaccent": 94232417
 	},
 	"owners": {
 		"joelparkerhenderson": {
-			"repos": 429,
-			"stars": 8617
+			"repos": 434,
+			"stars": 8550
 		},
 		"gitalias": {
 			"repos": 2,
-			"stars": 2704
+			"stars": 2707
 		},
 		"sixarm": {
-			"repos": 648,
-			"stars": 2941
+			"repos": 649,
+			"stars": 2950
 		},
 		"architecture-decision-record": {
 			"repos": 2,
-			"stars": 17518
+			"stars": 17688
 		},
 		"queue-theory": {
 			"repos": 2,
-			"stars": 2249
+			"stars": 2259
 		}
 	},
 	"repos": {
 		"international-patient-summary/international-patient-summary": {
-			"pushedAt": "2026-11-24",
+			"pushedAt": "2026-12-23",
 			"archived": false
 		},
 		"fhir-rust/fhir-rust": {
-			"pushedAt": "2026-11-24",
+			"pushedAt": "2026-12-23",
 			"archived": false
 		},
 		"hl7-rust/hl7-rust": {
-			"pushedAt": "2026-11-24",
+			"pushedAt": "2026-12-23",
 			"archived": false
 		},
 		"er7-rust/er7-rust": {
-			"pushedAt": "2026-11-24",
+			"pushedAt": "2026-12-23",
 			"archived": false
 		},
 		"snomed-rust/snomed-rust": {
-			"pushedAt": "2026-11-23",
+			"pushedAt": "2026-12-23",
 			"archived": false
 		},
 		"openehr-rust/openehr-rust": {
-			"pushedAt": "2026-11-24",
+			"pushedAt": "2026-12-23",
 			"archived": false
 		},
 		"joelparkerhenderson/nhs-number-using-rust": {
@@ -128,31 +128,31 @@
 			"archived": false
 		},
 		"schematron-rust/schematron-rust": {
-			"pushedAt": "2026-11-24",
+			"pushedAt": "2026-12-23",
 			"archived": false
 		},
 		"who-fic-rust/who-fic-rust": {
-			"pushedAt": "2026-11-24",
+			"pushedAt": "2026-12-23",
 			"archived": false
 		},
 		"formexamples/form-examples": {
-			"pushedAt": "2026-11-23",
+			"pushedAt": "2026-12-23",
 			"archived": false
 		},
 		"publicprojects-io/digital-health-rust-crate": {
-			"pushedAt": "2026-11-21",
+			"pushedAt": "2026-12-04",
 			"archived": false
 		},
 		"healthprojects/health-economics-rust-crate": {
-			"pushedAt": "2026-11-21",
+			"pushedAt": "2026-12-04",
 			"archived": false
 		},
 		"electronic-patient-record/electronic-patient-record": {
-			"pushedAt": "2026-11-24",
+			"pushedAt": "2026-12-23",
 			"archived": false
 		},
 		"patient-administration-system/patient-administration-system": {
-			"pushedAt": "2026-11-24",
+			"pushedAt": "2026-12-23",
 			"archived": false
 		},
 		"emergency-care-system/emergency-care-system": {
@@ -168,35 +168,35 @@
 			"archived": false
 		},
 		"publicprojects-io/public-value-rust-crate": {
-			"pushedAt": "2026-11-21",
+			"pushedAt": "2026-12-04",
 			"archived": false
 		},
 		"coordinated-vulnerability-disclosure/coordinated-vulnerability-disclosure": {
-			"pushedAt": "2026-11-21",
+			"pushedAt": "2026-12-12",
 			"archived": false
 		},
 		"lilydesignsystem/lily-design-system": {
-			"pushedAt": "2026-11-24",
+			"pushedAt": "2026-12-23",
 			"archived": false
 		},
 		"service-management-guide/service-management-guide": {
-			"pushedAt": "2026-11-22",
+			"pushedAt": "2026-12-18",
 			"archived": false
 		},
 		"agile-itil-guide/agile-itil-guide": {
-			"pushedAt": "2026-11-22",
+			"pushedAt": "2026-12-18",
 			"archived": false
 		},
 		"ways-of-working/ways-of-working": {
-			"pushedAt": "2026-08-13",
+			"pushedAt": "2026-12-11",
 			"archived": false
 		},
 		"architecture-decision-record/architecture-decision-record": {
-			"pushedAt": "2026-11-21",
+			"pushedAt": "2026-12-04",
 			"archived": false
 		},
 		"publicprojects-io/software-engineering-rust-crate": {
-			"pushedAt": "2026-11-21",
+			"pushedAt": "2026-12-04",
 			"archived": false
 		},
 		"assertables/assertables-rust-crate": {
@@ -212,7 +212,7 @@
 			"archived": false
 		},
 		"queue-theory/queue-theory": {
-			"pushedAt": "2026-11-24",
+			"pushedAt": "2026-12-04",
 			"archived": false
 		},
 		"joelparkerhenderson/git-commit-message": {
@@ -264,34 +264,34 @@
 			"licence": "MIT OR Apache-2.0 OR GPL-2.0 OR GPL-3.0 OR BSD-3-Clause"
 		},
 		"fhir": {
-			"version": "4.2.4",
-			"released": "2026-10-16",
-			"licence": "MIT OR Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only"
+			"version": "5.1.0",
+			"released": "2026-12-23",
+			"licence": "MIT OR Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only OR OGL-UK-3.0 OR CC-BY-SA-4.0"
 		},
 		"hl7": {
-			"version": "0.2.3",
-			"released": "2026-10-16",
-			"licence": "MIT OR Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only"
+			"version": "0.8.0",
+			"released": "2026-12-23",
+			"licence": "MIT OR Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only OR OGL-UK-3.0 OR CC-BY-SA-4.0"
 		},
 		"er7": {
-			"version": "0.3.0",
-			"released": "2026-11-17",
-			"licence": "MIT OR Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only"
+			"version": "0.5.4",
+			"released": "2026-12-20",
+			"licence": "MIT OR Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only OR OGL-UK-3.0 OR CC-BY-SA-4.0"
 		},
 		"snomed": {
-			"version": "0.56.1",
-			"released": "2026-10-16",
-			"licence": "Apache-2.0 OR MIT"
+			"version": "0.65.0",
+			"released": "2026-12-23",
+			"licence": "MIT OR Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only OR OGL-UK-3.0 OR CC-BY-SA-4.0"
 		},
 		"openehr": {
-			"version": "0.11.0",
-			"released": "2026-11-17",
-			"licence": "MIT OR Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only"
+			"version": "0.16.0",
+			"released": "2026-12-16",
+			"licence": "MIT OR Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only OR OGL-UK-3.0 OR CC-BY-SA-4.0"
 		},
 		"schematron": {
-			"version": "0.17.1",
-			"released": "2026-11-20",
-			"licence": "MIT OR Apache-2.0 OR GPL-2.0-only OR GPL-3.0-only"
+			"version": "0.24.0",
+			"released": "2026-12-23",
+			"licence": "MIT OR Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only OR OGL-UK-3.0 OR CC-BY-SA-4.0"
 		},
 		"software-engineering": {
 			"version": "1.1.2",
@@ -304,9 +304,9 @@
 			"licence": "MIT OR Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only"
 		},
 		"who-fic": {
-			"version": "0.4.0",
-			"released": "2026-11-17",
-			"licence": "MIT OR Apache-2.0"
+			"version": "0.7.0",
+			"released": "2026-12-23",
+			"licence": "MIT OR Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only OR OGL-UK-3.0 OR CC-BY-SA-4.0"
 		},
 		"digital-health": {
 			"version": "1.2.3",
