@@ -1,8 +1,8 @@
 {
-	"asOf": "2026-12-23",
+	"asOf": "2026-12-25",
 	"github": {
 		"architecture-decision-record/architecture-decision-record": {
-			"stars": 17685,
+			"stars": 17692,
 			"forks": 2831
 		},
 		"gitalias/gitalias": {
@@ -59,22 +59,22 @@
 		}
 	},
 	"crates": {
-		"assertables": 3196398,
-		"nhs-number": 19386,
-		"fhir": 15130,
-		"hl7": 6950,
-		"er7": 23091,
-		"snomed": 4420,
-		"openehr": 1095,
-		"schematron": 430,
-		"software-engineering": 130,
+		"assertables": 3201629,
+		"nhs-number": 19490,
+		"fhir": 15505,
+		"hl7": 7192,
+		"er7": 24977,
+		"snomed": 4807,
+		"openehr": 1187,
+		"schematron": 454,
+		"software-engineering": 131,
 		"public-value": 127,
-		"who-fic": 130,
+		"who-fic": 140,
 		"digital-health": 86,
 		"health-economics": 86
 	},
 	"gems": {
-		"sixarm_ruby_unaccent": 94232417
+		"sixarm_ruby_unaccent": 94256078
 	},
 	"owners": {
 		"joelparkerhenderson": {
@@ -91,7 +91,7 @@
 		},
 		"architecture-decision-record": {
 			"repos": 2,
-			"stars": 17688
+			"stars": 17695
 		},
 		"queue-theory": {
 			"repos": 2,
@@ -100,27 +100,27 @@
 	},
 	"repos": {
 		"international-patient-summary/international-patient-summary": {
-			"pushedAt": "2026-12-23",
+			"pushedAt": "2026-12-25",
 			"archived": false
 		},
 		"fhir-rust/fhir-rust": {
-			"pushedAt": "2026-12-23",
+			"pushedAt": "2026-12-25",
 			"archived": false
 		},
 		"hl7-rust/hl7-rust": {
-			"pushedAt": "2026-12-23",
+			"pushedAt": "2026-12-25",
 			"archived": false
 		},
 		"er7-rust/er7-rust": {
-			"pushedAt": "2026-12-23",
+			"pushedAt": "2026-12-25",
 			"archived": false
 		},
 		"snomed-rust/snomed-rust": {
-			"pushedAt": "2026-12-23",
+			"pushedAt": "2026-12-25",
 			"archived": false
 		},
 		"openehr-rust/openehr-rust": {
-			"pushedAt": "2026-12-23",
+			"pushedAt": "2026-12-25",
 			"archived": false
 		},
 		"joelparkerhenderson/nhs-number-using-rust": {
@@ -128,15 +128,15 @@
 			"archived": false
 		},
 		"schematron-rust/schematron-rust": {
-			"pushedAt": "2026-12-23",
+			"pushedAt": "2026-12-25",
 			"archived": false
 		},
 		"who-fic-rust/who-fic-rust": {
-			"pushedAt": "2026-12-23",
+			"pushedAt": "2026-12-25",
 			"archived": false
 		},
 		"formexamples/form-examples": {
-			"pushedAt": "2026-12-23",
+			"pushedAt": "2026-12-25",
 			"archived": false
 		},
 		"publicprojects-io/digital-health-rust-crate": {
@@ -148,11 +148,11 @@
 			"archived": false
 		},
 		"electronic-patient-record/electronic-patient-record": {
-			"pushedAt": "2026-12-23",
+			"pushedAt": "2026-12-25",
 			"archived": false
 		},
 		"patient-administration-system/patient-administration-system": {
-			"pushedAt": "2026-12-23",
+			"pushedAt": "2026-12-25",
 			"archived": false
 		},
 		"emergency-care-system/emergency-care-system": {
@@ -176,7 +176,7 @@
 			"archived": false
 		},
 		"lilydesignsystem/lily-design-system": {
-			"pushedAt": "2026-12-23",
+			"pushedAt": "2026-12-25",
 			"archived": false
 		},
 		"service-management-guide/service-management-guide": {
@@ -269,28 +269,28 @@
 			"licence": "MIT OR Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only OR OGL-UK-3.0 OR CC-BY-SA-4.0"
 		},
 		"hl7": {
-			"version": "0.8.0",
-			"released": "2026-12-23",
+			"version": "0.10.0",
+			"released": "2026-12-24",
 			"licence": "MIT OR Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only OR OGL-UK-3.0 OR CC-BY-SA-4.0"
 		},
 		"er7": {
-			"version": "0.5.4",
-			"released": "2026-12-20",
+			"version": "0.7.0",
+			"released": "2026-12-24",
 			"licence": "MIT OR Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only OR OGL-UK-3.0 OR CC-BY-SA-4.0"
 		},
 		"snomed": {
-			"version": "0.65.0",
-			"released": "2026-12-23",
+			"version": "0.66.1",
+			"released": "2026-12-24",
 			"licence": "MIT OR Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only OR OGL-UK-3.0 OR CC-BY-SA-4.0"
 		},
 		"openehr": {
-			"version": "0.16.0",
-			"released": "2026-12-16",
+			"version": "0.19.0",
+			"released": "2026-12-24",
 			"licence": "MIT OR Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only OR OGL-UK-3.0 OR CC-BY-SA-4.0"
 		},
 		"schematron": {
-			"version": "0.24.0",
-			"released": "2026-12-23",
+			"version": "0.25.0",
+			"released": "2026-12-24",
 			"licence": "MIT OR Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only OR OGL-UK-3.0 OR CC-BY-SA-4.0"
 		},
 		"software-engineering": {
@@ -304,8 +304,8 @@
 			"licence": "MIT OR Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only"
 		},
 		"who-fic": {
-			"version": "0.7.0",
-			"released": "2026-12-23",
+			"version": "0.7.1",
+			"released": "2026-12-24",
 			"licence": "MIT OR Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only OR OGL-UK-3.0 OR CC-BY-SA-4.0"
 		},
 		"digital-health": {
