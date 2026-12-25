@@ -149,7 +149,7 @@ describe('SitePickerBar', () => {
 		themeProps: { onChange: (value: string) => void; cookieName: string };
 		localeProps: { value: string; onChange: (code: string) => void };
 		shareProps: { title: string };
-		labels: Record<string, string>;
+		messages: Record<string, string>;
 	};
 	const spied = () => (globalThis as unknown as { spiedProps: Spied }).spiedProps;
 
@@ -159,7 +159,7 @@ describe('SitePickerBar', () => {
 		expect(spied().themeProps.cookieName).toBe('');
 		expect(spied().shareProps.title).toBe('Über · Public Projects');
 		expect(spied().localeProps.value).toBe('de-de');
-		expect(spied().labels.theme).not.toBe('Colour theme');
+		expect(spied().messages.theme).not.toBe('Colour theme');
 		spied().searchProps.navigate('/de-de/search/?q=fhir');
 		expect(goto).toHaveBeenCalledWith('/de-de/search/?q=fhir');
 	});
