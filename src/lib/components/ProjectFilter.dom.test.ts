@@ -24,7 +24,7 @@ describe('ProjectFilter', () => {
 			`All categories (${PROJECTS.length})`,
 			'Health Care (17)',
 			'Public Value (6)',
-			'Software Engineering (12)',
+			'Software Engineering (13)',
 			'Business Leadership (3)'
 		]);
 		buttons[4].click();

@@ -71,7 +71,8 @@
 		"public-value": 127,
 		"who-fic": 140,
 		"digital-health": 86,
-		"health-economics": 86
+		"health-economics": 86,
+		"axa": 20350
 	},
 	"gems": {
 		"sixarm_ruby_unaccent": 94256078
@@ -250,6 +251,10 @@
 		"joelparkerhenderson/demo-rust-axum": {
 			"pushedAt": "2025-07-13",
 			"archived": false
+		},
+		"publicprojects-io/axa": {
+			"pushedAt": "2026-12-25",
+			"archived": false
 		}
 	},
 	"crateVersions": {
@@ -317,6 +322,11 @@
 			"version": "1.0.4",
 			"released": "2026-11-20",
 			"licence": "MIT OR Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only"
+		},
+		"axa": {
+			"version": "0.30.0",
+			"released": "2026-12-25",
+			"licence": "MIT OR Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only OR OGL-UK-3.0 OR CC-BY-SA-4.0"
 		}
 	},
 	"gemVersions": {

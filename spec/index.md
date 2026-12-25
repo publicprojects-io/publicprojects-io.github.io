@@ -181,7 +181,7 @@ public open source for the global good.
 - Project names are translated when they describe the project ("Care Plan" →
   "Cynllun Gofal"), keeping standard and product names inside them ("FHIR for Rust" →
   "FHIR ar gyfer Rust"). Brand and product names stay in English (Lily Design System,
-  GitAlias, Assertables, Num, Bold Contacts, Unicode Separated Values, Demo Rust Axum).
+  GitAlias, Assertables, Axa, Num, Bold Contacts, Unicode Separated Values, Demo Rust Axum).
   Every project name is a catalogue entry, brands mapping to themselves, so the strict
   build catches a new project with no entry. Search still matches the English name, and
   the JSON-LD keeps the English name beside its English description.
@@ -446,7 +446,7 @@ handlers and `onMount` run.
   after a number take one of three forms (1 результат, 3 результата, 5
   результатов), but a fragment such as "results for" has one translation, which
   uses the "5" form, as does "free, open source projects" after the project count
-  (right for 38 projects). `tCount()` adds the "1" and "3" forms for these, the
+  (right for 39 projects). `tCount()` adds the "1" and "3" forms for these, the
   home page area counts, and the card and tile counts.
 - bn-001 and bn-in are copies of bn-bd, addressing the reader as "আপনি". The site
   uses no wording that differs between Bangladesh and India, so bn-in needs no

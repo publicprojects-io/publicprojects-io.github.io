@@ -681,6 +681,20 @@ println!("{}", nhs_number.validate_check_digit());`,
 		tags: ['statistics', 'command line', 'POSIX']
 	},
 	{
+		slug: 'axa',
+		repo: 'publicprojects-io/axa',
+		name: 'Axa',
+		area: 'engineering',
+		summary: 'A Rust library that gives web services built with Axum the parts they share: middleware, service health checks, clear errors, background jobs, and graceful shutdown.',
+		description:
+			'A library, not a framework: each piece is ordinary Axum code that a team can read, replace, or leave out. Optional features add databases, sign-in sessions, API tokens, job queues, caching, and monitoring.',
+		value:
+			'With security headers, time limits, and service health checks built in, small teams can run safer, more reliable services, and spend more of their time on the people they serve.',
+		links: [crate('axa'), github('publicprojects-io/axa')],
+		stats: [{ kind: 'crate', key: 'axa' }],
+		tags: ['Rust', 'Axum', 'web services', 'databases']
+	},
+	{
 		slug: 'demo-rust-axum',
 		repo: 'joelparkerhenderson/demo-rust-axum',
 		status: 'demonstration',
